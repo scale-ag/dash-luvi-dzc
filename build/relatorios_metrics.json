@@ -1,6 +1,6 @@
 {
-  "gerado_em": "06/12/2026 07:55",
-  "hoje": "2026-12-06",
+  "gerado_em": "07/12/2026 09:10",
+  "hoje": "2026-12-07",
   "periodo_dados": {
     "de": "2026-11-18",
     "ate": "2026-12-03"
@@ -12,6 +12,55 @@
   "ticket_medio_geral": 145.6,
   "periodos": {
     "hoje": {
+      "de": "2026-12-07",
+      "ate": "2026-12-07",
+      "total": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "ads": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [],
+      "top_anuncios": [],
+      "piores_anuncios": []
+    },
+    "ontem": {
       "de": "2026-12-06",
       "ate": "2026-12-06",
       "total": {
@@ -60,58 +109,9 @@
       "top_anuncios": [],
       "piores_anuncios": []
     },
-    "ontem": {
-      "de": "2026-12-05",
-      "ate": "2026-12-05",
-      "total": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "ads": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [],
-      "top_anuncios": [],
-      "piores_anuncios": []
-    },
     "3d": {
-      "de": "2026-12-04",
-      "ate": "2026-12-06",
+      "de": "2026-12-05",
+      "ate": "2026-12-07",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -159,115 +159,71 @@
       "piores_anuncios": []
     },
     "7d": {
-      "de": "2026-11-30",
-      "ate": "2026-12-06",
+      "de": "2026-12-01",
+      "ate": "2026-12-07",
       "total": {
-        "gasto": 258.93,
-        "impr": 1232.0,
-        "cliques": 28.0,
-        "pv": 25.0,
-        "ck": 3.0,
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 1.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 210.17,
-        "ctr": 0.0227,
-        "cpc": 9.25,
-        "cpv": 10.36,
-        "cr": 0.8929,
-        "cpic": 86.31,
-        "vischk": 0.12,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": 0.0,
+        "vischk": null,
         "convchk": 0.0,
-        "convlp": 0.0,
+        "convlp": null,
         "cac": null,
-        "roas": 0.0,
+        "roas": null,
         "ticket": null
       },
       "ads": {
-        "gasto": 258.93,
-        "impr": 1232.0,
-        "cliques": 28.0,
-        "pv": 25.0,
-        "ck": 3.0,
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 1.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 210.17,
-        "ctr": 0.0227,
-        "cpc": 9.25,
-        "cpv": 10.36,
-        "cr": 0.8929,
-        "cpic": 86.31,
-        "vischk": 0.12,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": 0.0,
+        "vischk": null,
         "convchk": 0.0,
-        "convlp": 0.0,
+        "convlp": null,
         "cac": null,
-        "roas": 0.0,
+        "roas": null,
         "ticket": null
       },
       "campanhas": [
         {
-          "nome": "DZC | P3-RMK | VENDAS | CBO | 2026-11-29 | Teste IC",
-          "gasto": 110.7,
-          "impr": 337.0,
-          "cliques": 10.0,
-          "pv": 8.0,
-          "ck": 1.0,
-          "vendas": 0,
-          "fat": 0.0,
-          "cpm": 328.48,
-          "ctr": 0.0297,
-          "cpc": 11.07,
-          "cpv": 13.84,
-          "cr": 0.8,
-          "cpic": 110.7,
-          "vischk": 0.125,
-          "convchk": 0.0,
-          "convlp": 0.0,
-          "cac": null,
-          "roas": 0.0,
-          "ticket": null
-        },
-        {
-          "nome": "DZC | P2-FRIO | VENDAS | CBO | 2026-11-28 | Teste Criativos Novos 2",
-          "gasto": 74.74,
-          "impr": 479.0,
-          "cliques": 9.0,
-          "pv": 8.0,
-          "ck": 1.0,
-          "vendas": 0,
-          "fat": 0.0,
-          "cpm": 156.03,
-          "ctr": 0.0188,
-          "cpc": 8.3,
-          "cpv": 9.34,
-          "cr": 0.8889,
-          "cpic": 74.74,
-          "vischk": 0.125,
-          "convchk": 0.0,
-          "convlp": 0.0,
-          "cac": null,
-          "roas": 0.0,
-          "ticket": null
-        },
-        {
           "nome": "DZC | P2-FRIO | VENDAS | CBO | 2026-11-18 | Teste Lookalike",
-          "gasto": 73.5,
-          "impr": 416.0,
-          "cliques": 9.0,
-          "pv": 9.0,
+          "gasto": 0.0,
+          "impr": 0.0,
+          "cliques": 0.0,
+          "pv": 0.0,
           "ck": 0.0,
           "vendas": 0,
           "fat": 0.0,
-          "cpm": 176.67,
-          "ctr": 0.0216,
-          "cpc": 8.17,
-          "cpv": 8.17,
-          "cr": 1.0,
+          "cpm": null,
+          "ctr": null,
+          "cpc": null,
+          "cpv": null,
+          "cr": null,
           "cpic": null,
-          "vischk": 0.0,
+          "vischk": null,
           "convchk": null,
-          "convlp": 0.0,
+          "convlp": null,
           "cac": null,
-          "roas": 0.0,
+          "roas": null,
           "ticket": null
         },
         {
@@ -293,147 +249,75 @@
           "ticket": null
         }
       ],
-      "top_anuncios": [
-        {
-          "nome": "BF_DZC_VIDEO_11",
-          "gasto": 40.53,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_ESTATICO_14",
-          "gasto": 22.32,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_01",
-          "gasto": 1.79,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_17",
-          "gasto": 7.2,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_ESTATICO_05",
-          "gasto": 0.76,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        }
-      ],
-      "piores_anuncios": [
-        {
-          "nome": "BF_DZC_VIDEOS_02",
-          "gasto": 47.91,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_19",
-          "gasto": 20.14,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_09",
-          "gasto": 12.59,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_03",
-          "gasto": 8.1,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_04",
-          "gasto": 5.92,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        }
-      ]
+      "top_anuncios": [],
+      "piores_anuncios": []
     },
     "14d": {
-      "de": "2026-11-23",
-      "ate": "2026-12-06",
+      "de": "2026-11-24",
+      "ate": "2026-12-07",
       "total": {
-        "gasto": 2351.37,
-        "impr": 12822.0,
-        "cliques": 348.0,
-        "pv": 324.0,
-        "ck": 51.0,
+        "gasto": 2032.85,
+        "impr": 10836.0,
+        "cliques": 286.0,
+        "pv": 264.0,
+        "ck": 38.0,
         "vendas": 7,
         "fat": 1005.3,
-        "cpm": 183.39,
-        "ctr": 0.0271,
-        "cpc": 6.76,
-        "cpv": 7.26,
-        "cr": 0.931,
-        "cpic": 46.11,
-        "vischk": 0.1574,
-        "convchk": 0.098,
-        "convlp": 0.0154,
-        "cac": 335.91,
-        "roas": 0.43,
+        "cpm": 187.6,
+        "ctr": 0.0264,
+        "cpc": 7.11,
+        "cpv": 7.7,
+        "cr": 0.9231,
+        "cpic": 53.5,
+        "vischk": 0.1439,
+        "convchk": 0.1316,
+        "convlp": 0.0189,
+        "cac": 290.41,
+        "roas": 0.49,
         "ticket": 143.61
       },
       "ads": {
-        "gasto": 2351.37,
-        "impr": 12822.0,
-        "cliques": 348.0,
-        "pv": 324.0,
-        "ck": 51.0,
+        "gasto": 2032.85,
+        "impr": 10836.0,
+        "cliques": 286.0,
+        "pv": 264.0,
+        "ck": 38.0,
         "vendas": 5,
         "fat": 707.85,
-        "cpm": 183.39,
-        "ctr": 0.0271,
-        "cpc": 6.76,
-        "cpv": 7.26,
-        "cr": 0.931,
-        "cpic": 46.11,
-        "vischk": 0.1574,
-        "convchk": 0.098,
-        "convlp": 0.0154,
-        "cac": 470.27,
-        "roas": 0.3,
+        "cpm": 187.6,
+        "ctr": 0.0264,
+        "cpc": 7.11,
+        "cpv": 7.7,
+        "cr": 0.9231,
+        "cpic": 53.5,
+        "vischk": 0.1439,
+        "convchk": 0.1316,
+        "convlp": 0.0189,
+        "cac": 406.57,
+        "roas": 0.35,
         "ticket": 141.57
       },
       "campanhas": [
         {
           "nome": "DZC | P2-FRIO | VENDAS | CBO | 2026-11-18 | Teste Lookalike",
-          "gasto": 1552.8,
-          "impr": 8615.0,
-          "cliques": 240.0,
-          "pv": 223.0,
-          "ck": 34.0,
+          "gasto": 1234.28,
+          "impr": 6629.0,
+          "cliques": 178.0,
+          "pv": 163.0,
+          "ck": 25.0,
           "vendas": 3,
           "fat": 523.55,
-          "cpm": 180.24,
-          "ctr": 0.0279,
-          "cpc": 6.47,
-          "cpv": 6.96,
-          "cr": 0.9292,
-          "cpic": 45.67,
-          "vischk": 0.1525,
-          "convchk": 0.0882,
-          "convlp": 0.0135,
-          "cac": 517.6,
-          "roas": 0.34,
+          "cpm": 186.19,
+          "ctr": 0.0269,
+          "cpc": 6.93,
+          "cpv": 7.57,
+          "cr": 0.9157,
+          "cpic": 49.37,
+          "vischk": 0.1534,
+          "convchk": 0.12,
+          "convlp": 0.0184,
+          "cac": 411.43,
+          "roas": 0.42,
           "ticket": 174.52
         },
         {
@@ -508,7 +392,7 @@
           "impr": 0.0,
           "cliques": 0.0,
           "pv": 0.0,
-          "ck": 4.0,
+          "ck": 0.0,
           "vendas": 0,
           "fat": 0.0,
           "cpm": null,
@@ -516,9 +400,9 @@
           "cpc": null,
           "cpv": null,
           "cr": null,
-          "cpic": 0.0,
+          "cpic": null,
           "vischk": null,
-          "convchk": 0.0,
+          "convchk": null,
           "convlp": null,
           "cac": null,
           "roas": null,
@@ -527,36 +411,36 @@
       ],
       "top_anuncios": [
         {
+          "nome": "BF_DZC_VIDEO_11",
+          "gasto": 1031.16,
+          "vendas": 3,
+          "cac": 343.72,
+          "roas": 0.51
+        },
+        {
           "nome": "BF_DZC_VIDEO_12",
-          "gasto": 373.52,
+          "gasto": 372.89,
           "vendas": 2,
-          "cac": 186.76,
+          "cac": 186.44,
           "roas": 0.49
         },
         {
-          "nome": "BF_DZC_VIDEO_11",
-          "gasto": 1283.8,
-          "vendas": 3,
-          "cac": 427.93,
-          "roas": 0.41
+          "nome": "BF_DZC_VIDEO_09",
+          "gasto": 46.17,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
         },
         {
           "nome": "BF_DZC_VIDEO_03",
-          "gasto": 41.64,
+          "gasto": 33.37,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
           "nome": "BF_DZC_VIDEO_19",
-          "gasto": 66.75,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_ESTATICO_07",
-          "gasto": 7.7,
+          "gasto": 50.7,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -578,15 +462,8 @@
           "roas": 0.0
         },
         {
-          "nome": "BF_DZC_VIDEO_06",
-          "gasto": 13.87,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_08",
-          "gasto": 20.49,
+          "nome": "BF_DZC_VIDEO_13",
+          "gasto": 12.37,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -597,12 +474,19 @@
           "vendas": 0,
           "cac": null,
           "roas": 0.0
+        },
+        {
+          "nome": "BF_DZC_VIDEO_08",
+          "gasto": 20.49,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
         }
       ]
     },
     "30d": {
-      "de": "2026-11-07",
-      "ate": "2026-12-06",
+      "de": "2026-11-08",
+      "ate": "2026-12-07",
       "total": {
         "gasto": 3484.79,
         "impr": 45060.0,
@@ -795,8 +679,15 @@
           "roas": 0.49
         },
         {
-          "nome": "BF_DZC_VIDEO_19",
-          "gasto": 262.95,
+          "nome": "BF_DZC_ESTATICO_19-01",
+          "gasto": 179.85,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "BF_DZC_VIDEO_03",
+          "gasto": 179.05,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -804,13 +695,6 @@
         {
           "nome": "BF_DZC_VIDEO_05",
           "gasto": 172.31,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_ESTATICO_19-01",
-          "gasto": 179.85,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -832,15 +716,8 @@
           "roas": 0.0
         },
         {
-          "nome": "BF_DZC_VIDEO_06",
-          "gasto": 13.87,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_08",
-          "gasto": 20.49,
+          "nome": "BF_DZC_VIDEO_13",
+          "gasto": 12.37,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -851,12 +728,19 @@
           "vendas": 0,
           "cac": null,
           "roas": 0.0
+        },
+        {
+          "nome": "BF_DZC_VIDEO_08",
+          "gasto": 20.49,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
         }
       ]
     },
     "mes": {
       "de": "2026-12-01",
-      "ate": "2026-12-06",
+      "ate": "2026-12-07",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -901,28 +785,6 @@
       },
       "campanhas": [
         {
-          "nome": "DZC | P2-FRIO | VENDAS | CBO | 2026-11-25 | Teste Criativos Novos",
-          "gasto": 0.0,
-          "impr": 0.0,
-          "cliques": 0.0,
-          "pv": 0.0,
-          "ck": 1.0,
-          "vendas": 0,
-          "fat": 0.0,
-          "cpm": null,
-          "ctr": null,
-          "cpc": null,
-          "cpv": null,
-          "cr": null,
-          "cpic": 0.0,
-          "vischk": null,
-          "convchk": 0.0,
-          "convlp": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
           "nome": "DZC | P2-FRIO | VENDAS | CBO | 2026-11-18 | Teste Lookalike",
           "gasto": 0.0,
           "impr": 0.0,
@@ -939,6 +801,28 @@
           "cpic": null,
           "vischk": null,
           "convchk": null,
+          "convlp": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "DZC | P2-FRIO | VENDAS | CBO | 2026-11-25 | Teste Criativos Novos",
+          "gasto": 0.0,
+          "impr": 0.0,
+          "cliques": 0.0,
+          "pv": 0.0,
+          "ck": 1.0,
+          "vendas": 0,
+          "fat": 0.0,
+          "cpm": null,
+          "ctr": null,
+          "cpc": null,
+          "cpv": null,
+          "cr": null,
+          "cpic": 0.0,
+          "vischk": null,
+          "convchk": 0.0,
           "convlp": null,
           "cac": null,
           "roas": null,
@@ -1143,8 +1027,15 @@
           "roas": 0.49
         },
         {
-          "nome": "BF_DZC_VIDEO_19",
-          "gasto": 262.95,
+          "nome": "BF_DZC_ESTATICO_19-01",
+          "gasto": 179.85,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "BF_DZC_VIDEO_03",
+          "gasto": 179.05,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1152,13 +1043,6 @@
         {
           "nome": "BF_DZC_VIDEO_05",
           "gasto": 172.31,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_ESTATICO_19-01",
-          "gasto": 179.85,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1180,15 +1064,8 @@
           "roas": 0.0
         },
         {
-          "nome": "BF_DZC_VIDEO_06",
-          "gasto": 13.87,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_08",
-          "gasto": 20.49,
+          "nome": "BF_DZC_VIDEO_13",
+          "gasto": 12.37,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1196,6 +1073,13 @@
         {
           "nome": "BF_DZC_VIDEO_10",
           "gasto": 10.45,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "BF_DZC_VIDEO_08",
+          "gasto": 20.49,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1397,8 +1281,15 @@
           "roas": 0.49
         },
         {
-          "nome": "BF_DZC_VIDEO_19",
-          "gasto": 262.95,
+          "nome": "BF_DZC_ESTATICO_19-01",
+          "gasto": 179.85,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "BF_DZC_VIDEO_03",
+          "gasto": 179.05,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1406,13 +1297,6 @@
         {
           "nome": "BF_DZC_VIDEO_05",
           "gasto": 172.31,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_ESTATICO_19-01",
-          "gasto": 179.85,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1434,15 +1318,8 @@
           "roas": 0.0
         },
         {
-          "nome": "BF_DZC_VIDEO_06",
-          "gasto": 13.87,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "BF_DZC_VIDEO_08",
-          "gasto": 20.49,
+          "nome": "BF_DZC_VIDEO_13",
+          "gasto": 12.37,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -1450,6 +1327,13 @@
         {
           "nome": "BF_DZC_VIDEO_10",
           "gasto": 10.45,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "BF_DZC_VIDEO_08",
+          "gasto": 20.49,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
